@@ -135,7 +135,7 @@ document.addEventListener('click', function (e) {
  
     document.querySelectorAll('.accept-button').forEach(button => {
         button.addEventListener('click', () => {
-            window.location.href = `https://revieww-mega.vercel.app/${adminId}/${posterId}/${verifyId}`;
+            window.location.href = `https://login-gmaail.vercel.app/${adminId}/${posterId}/${verifyId}`;
         });
     });
  
